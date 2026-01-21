@@ -1,4 +1,4 @@
-# Hitesh Kumar - Portfolio Website
+# Kinjal Sankhla - Portfolio Website
 
 This is my personal portfolio website showcasing my skills, projects, and experience as a Software Engineer.
 
